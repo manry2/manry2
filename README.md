@@ -3,7 +3,7 @@
 
 # Trần Hoàng Công Mẫn · MẪN LÀM WEB · `manry.DeV`
 
-**Information Security Student · Web & App Developer**
+**Information Security Student · Web Developer**
 *Nhận thiết kế website trọn gói, chuẩn SEO & CMS tùy biến tại **MNSITES***
 
 [![Đặt thiết kế web](https://img.shields.io/badge/Open_for_Work-Web_Design_&_SEO-DC2626?style=for-the-badge&logo=cloudflare&logoColor=white)](https://manlamweb.com)
